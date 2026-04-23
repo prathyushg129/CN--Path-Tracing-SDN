@@ -102,7 +102,7 @@ pingall
 ## 🔹 Step 5: Path Tracing (Core Functionality)
 
 ### 📸 Screenshot:
-![PATH_TRACING](screenshots/network_topology.jpeg)
+![PATH_TRACING](screenshots/path_tracing.jpeg)
 
 ### ✅ Output:
 
